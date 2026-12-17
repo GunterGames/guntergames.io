@@ -1,6 +1,6 @@
 name: Mirror site from GunterGames.github.io
 
-# guntergames.gg serves a copy of the site at guntergames.github.io.
+# guntergames.io serves a copy of the site at guntergames.github.io.
 # The original stays where it is because live apps link to it
 # (privacy pages, app-ads.txt, and Ballistic's app links).
 # This job copies any changes across once a day, or on demand.
