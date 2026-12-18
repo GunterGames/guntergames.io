@@ -4,146 +4,227 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gunter Games</title>
-    <meta name="description" content="Gunter Games makes mobile games: Golf Realms and Ballistic: Brick Breaker. Support, privacy and contact.">
-    <link rel="icon" href="golfrealms/icon.png">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        :root {
-            --bg: #0b1220; --panel: rgba(255, 255, 255, 0.05); --line: rgba(255, 255, 255, 0.10);
-            --text: #ffffff; --soft: #c3cbd9; --dim: #8592a8;
-            --golf: #5fe08a; --golf-deep: #0f2a1a; --ballistic: #8f9ad8; --ballistic-deep: #1c1f3e;
-        }
-        body {
-            font-family: ui-rounded, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: radial-gradient(1200px 600px at 15% -10%, #16304f 0%, transparent 60%),
-                        radial-gradient(900px 500px at 100% 0%, #1d1a3f 0%, transparent 55%), var(--bg);
-            color: var(--text); min-height: 100vh; line-height: 1.6;
-        }
-        a { color: inherit; }
-        .container { max-width: 960px; margin: 0 auto; padding: 56px 20px 24px; }
-        header { margin-bottom: 44px; }
-        .wordmark { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.32em; color: var(--dim); text-transform: uppercase; }
-        h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.1; margin: 14px 0 12px; text-wrap: balance; }
-        .lede { color: var(--soft); font-size: 1.1rem; max-width: 58ch; }
-
-        .games { display: grid; gap: 22px; }
-        .game { border-radius: 24px; border: 1px solid var(--line); overflow: hidden; display: grid; }
-        .game.golf { background: linear-gradient(150deg, #13402a 0%, var(--golf-deep) 70%); grid-template-columns: 1.15fr 1fr; }
-        .game.ballistic { background: linear-gradient(150deg, #2a2d62 0%, var(--ballistic-deep) 75%); }
-        .game-body { padding: 32px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-        .game-title { display: flex; align-items: center; gap: 16px; }
-        .icon { width: 72px; height: 72px; border-radius: 17px; flex: 0 0 auto; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
-        .game h2 { font-size: 1.7rem; line-height: 1.15; }
-        .kicker { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
-        .golf .kicker { color: var(--golf); }
-        .ballistic .kicker { color: var(--ballistic); }
-        .game p { color: var(--soft); max-width: 60ch; }
-        .facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
-        .facts li { font-size: 0.85rem; font-weight: 700; color: var(--text); background: rgba(255, 255, 255, 0.08); padding: 5px 11px; border-radius: 999px; }
-        .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
-        .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 13px; font-weight: 800; text-decoration: none; font-size: 0.95rem; }
-        .btn svg { width: 17px; height: 17px; }
-        .btn.primary { background: #ffffff; color: #0b1220; }
-        .btn.primary:hover { background: #e8eef7; }
-        .btn.quiet { background: rgba(255, 255, 255, 0.08); color: var(--text); border: 1px solid var(--line); }
-        .btn.quiet:hover { background: rgba(255, 255, 255, 0.14); }
-
-        .gallery { position: relative; min-height: 380px; overflow: hidden; }
-        .gallery img { position: absolute; width: 46%; max-width: 210px; border-radius: 18px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); }
-        .gallery img:nth-child(1) { left: 8%; top: 34px; transform: rotate(-5deg); }
-        .gallery img:nth-child(2) { right: 8%; top: 70px; transform: rotate(4deg); }
-
-        .contact { margin-top: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 30px 32px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
-        .contact h2 { font-size: 1.3rem; margin-bottom: 4px; }
-        .contact p { color: var(--soft); }
-        .contact strong { user-select: all; }
-
-        footer { text-align: center; padding: 34px 20px 40px; color: var(--dim); font-size: 0.9rem; }
-        footer a { color: var(--soft); text-decoration: none; margin: 0 8px; }
-        footer a:hover { text-decoration: underline; }
-
-        @media (max-width: 760px) {
-            .game.golf { grid-template-columns: 1fr; }
-            .gallery { min-height: 300px; order: -1; }
-            .gallery img { width: 40%; }
-            .game-body { padding: 24px 22px 26px; }
-            .contact { padding: 24px 22px; }
-        }
-    </style>
+    <meta name="description" content="Gunter Games makes mobile games: Golf Realms, Disc Golf Realms and Ballistic: Brick Breaker. Find the games, help for each one, and how to reach us.">
+    <link rel="canonical" href="https://guntergames.io/">
+    <meta name="theme-color" content="#1c56c9">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gunter Games">
+    <meta property="og:title" content="Gunter Games">
+    <meta property="og:description" content="Gunter Games makes mobile games: Golf Realms, Disc Golf Realms and Ballistic: Brick Breaker. Find the games, help for each one, and how to reach us.">
+    <meta property="og:url" content="https://guntergames.io/">
+    <meta property="og:image" content="https://guntergames.io/golf-realms/media/og-1200x630.jpg">
+    <link rel="icon" href="/assets/favicon.svg">
+    <link rel="preload" href="/assets/nunito.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="wordmark">Gunter Games</div>
-            <h1>Games that are easy to pick up and hard to put down.</h1>
-            <p class="lede">We're an independent studio making mobile games. Here you'll find our games, help for each one, and how to reach us.</p>
-        </header>
-
-        <main class="games">
-            <article class="game golf">
-                <div class="game-body">
-                    <div class="game-title">
-                        <img class="icon" src="golfrealms/icon.png" width="240" height="240" alt="Golf Realms app icon">
-                        <div>
-                            <div class="kicker">New &middot; iPhone</div>
-                            <h2>Golf Realms</h2>
-                        </div>
-                    </div>
-                    <p>Real golf in unreal places. Swing with one finger and watch the ball fly, curve and roll with real physics, on courses from seaside cliffs and dinosaur islands to rivers of lava and the Moon.</p>
-                    <ul class="facts">
-                        <li>20 courses</li>
-                        <li>7 mini golf parks</li>
-                        <li>Daily Cup</li>
-                        <li>Tour seasons</li>
-                        <li>Play friends online</li>
-                    </ul>
-                    <div class="actions">
-                        <a class="btn primary" href="https://apps.apple.com/app/id6822476463"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
-                        <a class="btn quiet" href="golf-realms/">Game page</a>
-                        <a class="btn quiet" href="golfrealms/">Help &amp; FAQ</a>
-                        <a class="btn quiet" href="golfrealms/privacy.html">Privacy</a>
-                    </div>
-                </div>
-                <div class="gallery" aria-hidden="true">
-                    <img src="golfrealms/shots/01-flyC.jpg" width="360" height="782" alt="">
-                    <img src="golfrealms/shots/02-tracer.jpg" width="360" height="782" alt="">
-                </div>
-            </article>
-
-            <article class="game ballistic">
-                <div class="game-body">
-                    <div class="game-title">
-                        <img class="icon" src="ballistic/icon.png" width="240" height="240" alt="Ballistic: Brick Breaker app icon">
-                        <div>
-                            <div class="kicker">iPhone</div>
-                            <h2>Ballistic: Brick Breaker</h2>
-                        </div>
-                    </div>
-                    <p>Aim, launch and destroy. A modern take on the classic brick breaker: launch balls to smash blocks, collect power-ups and chase high scores across Classic, Blitz, Puzzle and more.</p>
-                    <div class="actions">
-                        <a class="btn primary" href="https://apps.apple.com/app/id6759799871"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
-                        <a class="btn quiet" href="ballistic/">Help &amp; FAQ</a>
-                        <a class="btn quiet" href="privacy.html">Privacy</a>
-                    </div>
-                </div>
-            </article>
-        </main>
-
-        <section class="contact">
+    <header class="sky">
+        <div class="wrap nav">
+            <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg><span>Gunter Games</span></a>
+            <nav aria-label="Site"><ul>
+                <li><a href="/#games">Games</a></li>
+                <li><a href="/#help">Help</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul></nav>
+        </div>
+        <span class="isle edge" style="width: 54px; left: 1.4%; top: 118px;"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg></span>
+        <span class="isle" style="width: 46px; left: 46%; top: 92px;"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg></span>
+        <span class="isle edge" style="width: 58px; right: 1.4%; top: 400px;"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg></span>
+        <div class="wrap hero">
             <div>
-                <h2>Contact &amp; support</h2>
-                <p>Email <strong>support@guntergames.io</strong>. Tell us which game, your device and its iOS version. We usually reply within a couple of days.</p>
+                <p class="eyebrow">Independent game studio</p>
+                <h1>Games that are easy to pick up and hard to put down.</h1>
+                <p class="lede">Golf on floating islands, disc golf through a dinosaur jungle, and a brick breaker that keeps you chasing one more score. All free to play on iPhone.</p>
+                <div class="actions">
+                    <a class="btn gold" href="#games">See the games</a>
+                    <a class="btn ghost" href="#help">Get help</a>
+                </div>
             </div>
-            <a class="btn primary" href="mailto:support@guntergames.io">Email us</a>
-        </section>
-    </div>
+            <div class="phones" aria-hidden="true">
+                <img src="/golf-realms/media/shots/01-cloud-kingdom.jpg" width="600" height="1304" alt="">
+                <img src="/discgolfrealms/shots/01-fantasy.jpg" width="480" height="1044" alt="">
+            </div>
+        </div>
+    </header>
 
-    <footer>
-        &copy; 2026 Gunter Games LLC
-        <div style="margin-top: 8px;">7901 4th St N #37994, St. Petersburg, FL 33702</div>
-        <div style="margin-top: 8px;">
-            <a href="golfrealms/privacy.html">Golf Realms privacy</a>
-            <a href="privacy.html">Ballistic privacy</a>
+    <main>
+        <div class="wrap">
+            <section class="section" id="games" aria-labelledby="games-title">
+                <div class="section-head">
+                    <h2 id="games-title">Our games</h2>
+                    <p>Free on the App Store</p>
+                </div>
+                <div class="games">
+                    <article class="game">
+                        <div class="game-body">
+                            <div class="game-title">
+                                <img src="/golfrealms/icon.png" width="240" height="240" alt="Golf Realms app icon">
+                                <div>
+                                    <p class="eyebrow">Golf and mini golf</p>
+                                    <h3>Golf Realms</h3>
+                                </div>
+                            </div>
+                            <p>Real golf in unreal places. Swing with one finger and watch the ball fly, curve and roll with real physics, on courses from seaside cliffs and dinosaur islands to rivers of lava and the Moon.</p>
+                            <ul class="chips">
+                                <li>20 courses</li>
+                                <li>7 mini golf parks</li>
+                                <li>Daily Cup</li>
+                                <li>Tour seasons</li>
+                                <li>Play friends online</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn dark" href="https://apps.apple.com/app/id6822476463"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
+                                <a class="btn line" href="/golf-realms/">Game page</a>
+                            </div>
+                            <p class="links"><a href="/golfrealms/">Help and FAQ</a><a href="/golf-realms/press/">Press kit</a><a href="/golfrealms/privacy.html">Privacy</a></p>
+                        </div>
+                        <div class="game-art" aria-hidden="true">
+                            <img src="/golf-realms/media/shots/03-hole-in-one.jpg" width="600" height="1304" loading="lazy" alt="">
+                            <img src="/golf-realms/media/shots/05-moon.jpg" width="600" height="1304" loading="lazy" alt="">
+                        </div>
+                    </article>
+
+                    <article class="game disc flip">
+                        <div class="game-body">
+                            <div class="game-title">
+                                <img src="/discgolfrealms/icon.png" width="240" height="240" alt="Disc Golf Realms app icon">
+                                <div>
+                                    <p class="eyebrow">Disc golf</p>
+                                    <h3>Disc Golf Realms</h3>
+                                </div>
+                            </div>
+                            <p>Real disc golf in unreal places. Pull back, aim and swipe through, and every disc flies by its four numbers: speed, glide, turn and fade. Throw through a dinosaur jungle, across islands above the clouds and around the rim of a volcano.</p>
+                            <ul class="chips">
+                                <li>15 courses</li>
+                                <li>270 holes</li>
+                                <li>Daily Ace</li>
+                                <li>Weekly Cup</li>
+                                <li>Doubles</li>
+                                <li>Play friends online</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn dark" href="https://apps.apple.com/app/id6833097265"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
+                                <a class="btn line" href="/discgolfrealms/">Game page</a>
+                            </div>
+                            <p class="links"><a href="/discgolfrealms/#help">Help and FAQ</a><a href="/discgolfrealms/privacy.html">Privacy</a></p>
+                        </div>
+                        <div class="game-art" aria-hidden="true">
+                            <img src="/discgolfrealms/shots/03-chains.jpg" width="480" height="1044" loading="lazy" alt="">
+                            <img src="/discgolfrealms/shots/05-worlds.jpg" width="480" height="1044" loading="lazy" alt="">
+                        </div>
+                    </article>
+
+                    <article class="game brick">
+                        <div class="game-body">
+                            <div class="game-title">
+                                <img src="/ballistic/icon.png" width="240" height="240" alt="Ballistic: Brick Breaker app icon">
+                                <div>
+                                    <p class="eyebrow">Arcade</p>
+                                    <h3>Ballistic: Brick Breaker</h3>
+                                </div>
+                            </div>
+                            <p>Aim, launch and destroy. A modern take on the classic brick breaker: launch balls to smash blocks, collect power-ups and chase high scores across Classic, Blitz, Puzzle and more.</p>
+                            <ul class="chips">
+                                <li>Classic, Blitz and Puzzle</li>
+                                <li>Power-ups</li>
+                                <li>Skins and themes</li>
+                                <li>Leaderboards</li>
+                            </ul>
+                            <div class="actions">
+                                <a class="btn dark" href="https://apps.apple.com/app/id6759799871"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
+                                <a class="btn line" href="/ballistic/">Game page</a>
+                            </div>
+                            <p class="links"><a href="/ballistic/#help">Help and FAQ</a><a href="/privacy.html">Privacy</a></p>
+                        </div>
+                        <div class="game-art bricks" aria-hidden="true">
+                            <svg viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice">
+                                <g stroke="rgba(255,255,255,0.35)" stroke-width="2">
+                                    <rect x="14" y="20" width="76" height="34" rx="7" fill="#22c8ee"/><rect x="98" y="20" width="76" height="34" rx="7" fill="#22c8ee"/><rect x="182" y="20" width="76" height="34" rx="7" fill="#ff8a1f"/><rect x="266" y="20" width="76" height="34" rx="7" fill="#ff8a1f"/>
+                                    <rect x="14" y="62" width="76" height="34" rx="7" fill="#8457ff"/><rect x="98" y="62" width="76" height="34" rx="7" fill="#22c8ee"/><rect x="266" y="62" width="76" height="34" rx="7" fill="#ff8a1f"/>
+                                    <rect x="14" y="104" width="76" height="34" rx="7" fill="#8457ff"/><rect x="266" y="104" width="76" height="34" rx="7" fill="#ff4d8d"/>
+                                    <rect x="14" y="146" width="76" height="34" rx="7" fill="#ff4d8d"/>
+                                </g>
+                                <path d="M62 286 Q150 250 208 128" fill="none" stroke="#5fe6ff" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+                                <path d="M62 286 Q150 250 208 128" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+                                <circle cx="210" cy="122" r="19" fill="#ffffff"/>
+                                <g fill="#ffb347"><polygon points="232,84 244,78 240,92"/><polygon points="186,82 176,74 190,72"/><polygon points="244,118 258,116 250,128"/></g>
+                                <g fill="#b89bff"><polygon points="170,104 158,100 166,114"/><polygon points="224,64 230,52 236,66"/></g>
+                            </svg>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="help" aria-labelledby="help-title">
+                <div class="section-head">
+                    <h2 id="help-title">Help and support</h2>
+                    <p>Pick your game for answers to common questions</p>
+                </div>
+                <div class="tiles">
+                    <a class="tile" href="/golfrealms/"><img src="/golfrealms/icon.png" width="108" height="108" alt=""><div><b>Golf Realms</b><span>Help and FAQ</span></div></a>
+                    <a class="tile" href="/discgolfrealms/#help"><img src="/discgolfrealms/icon.png" width="108" height="108" alt=""><div><b>Disc Golf Realms</b><span>Help and FAQ</span></div></a>
+                    <a class="tile" href="/ballistic/#help"><img src="/ballistic/icon.png" width="108" height="108" alt=""><div><b>Ballistic</b><span>Help and FAQ</span></div></a>
+                </div>
+                <div class="contact" id="contact">
+                    <div>
+                        <h3>Still stuck? Email us.</h3>
+                        <p>Write to <strong>support@guntergames.io</strong>. Tell us which game, your device and its iOS version. We usually reply within a couple of days.</p>
+                    </div>
+                    <a class="btn gold" href="mailto:support@guntergames.io">Email support</a>
+                </div>
+            </section>
+
+            <section class="section" aria-labelledby="about-title">
+                <div class="section-head">
+                    <h2 id="about-title">About Gunter Games</h2>
+                </div>
+                <div class="about">
+                    <div>
+                        <h3>The studio</h3>
+                        <p>Gunter Games LLC is an independent game studio in Florida. We make mobile games you can play with one finger and keep coming back to.</p>
+                    </div>
+                    <div>
+                        <h3>Press and creators</h3>
+                        <p>Writing about or streaming one of our games? The <a href="/golf-realms/press/">Golf Realms press kit</a> has art, screenshots and a trailer. For anything else, email <a href="mailto:support@guntergames.io">support@guntergames.io</a>.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <div class="cols">
+                <div>
+                    <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg><span>Gunter Games</span></a>
+                    <address>Gunter Games LLC<br>7901 4th St N #37994<br>St. Petersburg, FL 33702<br><a href="mailto:support@guntergames.io">support@guntergames.io</a></address>
+                </div>
+                <div>
+                    <h4>Games</h4>
+                    <ul>
+                        <li><a href="/golf-realms/">Golf Realms</a></li>
+                        <li><a href="/discgolfrealms/">Disc Golf Realms</a></li>
+                        <li><a href="/ballistic/">Ballistic: Brick Breaker</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="/golfrealms/">Golf Realms help</a></li>
+                        <li><a href="/discgolfrealms/#help">Disc Golf Realms help</a></li>
+                        <li><a href="/ballistic/#help">Ballistic help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Privacy</h4>
+                    <ul>
+                        <li><a href="/golfrealms/privacy.html">Golf Realms</a></li>
+                        <li><a href="/discgolfrealms/privacy.html">Disc Golf Realms</a></li>
+                        <li><a href="/privacy.html">Ballistic</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="legal">&copy; 2026 Gunter Games LLC. Apple, iPhone and App Store are trademarks of Apple Inc.</p>
         </div>
     </footer>
 </body>

@@ -3,242 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ballistic: Brick Breaker - Support</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f23 100%);
-            color: #ffffff;
-            min-height: 100vh;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .app-icon {
-            width: 120px;
-            height: 120px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 28px;
-            margin: 0 auto 24px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 48px;
-            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .tagline {
-            color: #a0a0a0;
-            font-size: 1.1rem;
-        }
-
-        section {
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 16px;
-            padding: 32px;
-            margin-bottom: 24px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-            color: #667eea;
-        }
-
-        p {
-            color: #c0c0c0;
-            margin-bottom: 16px;
-        }
-
-        .contact-btn {
-            display: inline-block;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 14px 32px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .contact-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
-        }
-
-        .faq-item {
-            margin-bottom: 24px;
-        }
-
-        .faq-item:last-child {
-            margin-bottom: 0;
-        }
-
-        .faq-question {
-            font-weight: 600;
-            color: #ffffff;
-            margin-bottom: 8px;
-        }
-
-        .faq-answer {
-            color: #a0a0a0;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 16px;
-            margin-top: 20px;
-        }
-
-        .feature {
-            background: rgba(102, 126, 234, 0.1);
-            padding: 20px;
-            border-radius: 12px;
-            text-align: center;
-        }
-
-        .feature-icon {
-            font-size: 32px;
-            margin-bottom: 12px;
-        }
-
-        .feature-title {
-            font-weight: 600;
-            color: #ffffff;
-            margin-bottom: 4px;
-        }
-
-        .feature-desc {
-            font-size: 0.9rem;
-            color: #a0a0a0;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            color: #606060;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #667eea;
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
-        }
-
-        .links {
-            margin-top: 16px;
-        }
-
-        .links a {
-            margin: 0 12px;
-        }
-    </style>
+    <title>Ballistic: Brick Breaker</title>
+    <meta name="description" content="Ballistic: Brick Breaker is an arcade brick breaker for iPhone. Game modes, power-ups, common questions and support.">
+    <link rel="canonical" href="https://guntergames.io/ballistic/">
+    <meta name="theme-color" content="#1c56c9">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gunter Games">
+    <meta property="og:title" content="Ballistic: Brick Breaker">
+    <meta property="og:description" content="Ballistic: Brick Breaker is an arcade brick breaker for iPhone. Game modes, power-ups, common questions and support.">
+    <meta property="og:url" content="https://guntergames.io/ballistic/">
+    <meta property="og:image" content="https://guntergames.io/golf-realms/media/og-1200x630.jpg">
+    <link rel="icon" href="/ballistic/icon.png">
+    <link rel="preload" href="/assets/nunito.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-    <div class="container">
-        <header>
-<a href="../" style="display:inline-block;color:#8f9ad8;text-decoration:none;font-size:0.85rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:26px;">&larr; Gunter Games</a>
-            <img class="app-icon" src="icon.png" alt="Ballistic: Brick Breaker app icon" style="display:block;object-fit:cover;">
-            <h1>Ballistic: Brick Breaker</h1>
-            <p class="tagline">Aim, launch, and destroy in this addictive arcade game</p>
-        </header>
+<body style="--accent: #6d4fe0; --tint: #efeaff;">
+    <header class="sky">
+        <div class="wrap nav">
+            <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg><span>Gunter Games</span></a>
+            <nav aria-label="Site"><ul>
+                <li><a href="/#games">Games</a></li>
+                <li><a href="/#help">Help</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul></nav>
+        </div>
+        <div class="wrap narrow page-head">
+            <img src="icon.png" width="208" height="208" alt="Ballistic: Brick Breaker app icon">
+            <div>
+                <p class="eyebrow">Free on iPhone</p>
+                <h1>Ballistic: Brick Breaker</h1>
+                <p class="sub">Aim, launch and destroy.</p>
+                <div class="actions"><a class="btn gold" href="https://apps.apple.com/app/id6759799871"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a><a class="btn ghost" href="#help">Help and FAQ</a></div>
+            </div>
+        </div>
+    </header>
 
-        <section>
-            <h2>About the Game</h2>
-            <p>Ballistic is a modern take on the classic brick breaker genre. Launch balls to destroy blocks, collect power-ups, and chase high scores across multiple game modes.</p>
+    <main>
+        <div class="wrap narrow doc">
+<section>
+<h2>About the game</h2>
+<p>Ballistic is a modern take on the classic brick breaker. Launch balls to destroy blocks, collect power-ups, and chase high scores across multiple game modes.</p>
+<div class="features">
+<div><b>Multiple modes</b><span>Classic, Blitz, Puzzle and more</span></div>
+<div><b>Power-ups</b><span>Fire, freeze, split and more</span></div>
+<div><b>Customization</b><span>Skins, themes and effects</span></div>
+<div><b>Leaderboards</b><span>Compete globally</span></div>
+</div>
+</section>
+<section id="help">
+<h2>Common questions</h2>
+<h3>How do I restore my purchases?</h3>
+<p>Go to Settings in the app and tap "Restore Purchases". Make sure you're signed in with the same Apple ID you used for the original purchase.</p>
+<h3>How do I remove ads?</h3>
+<p>You can purchase the "Remove Ads" option from the Shop. This is a one-time purchase that permanently removes all banner and interstitial ads.</p>
+<h3>My progress was lost. Can I recover it?</h3>
+<p>Game progress is stored locally on your device. If you deleted the app or switched devices, progress cannot be recovered. We recommend keeping your device backed up.</p>
+<h3>How does the prestige system work?</h3>
+<p>Once you reach a high enough lifetime score, you can prestige to reset your progress in exchange for permanent bonuses. Each prestige level gives you a 5% coin bonus.</p>
+</section>
+<section id="contact">
+<h2>Contact support</h2>
+<p>Need help with Ballistic? Email <strong><a href="mailto:support@guntergames.io">support@guntergames.io</a></strong> and include your device model and iOS version. We usually reply within a couple of days.</p>
+<p><a class="btn dark" href="mailto:support@guntergames.io">Email support</a></p>
+</section>
+<section>
+<h2>Privacy</h2>
+<p>Read the <a href="/privacy.html">Ballistic privacy policy</a>.</p>
+</section>
+        </div>
+    </main>
 
-            <div class="features-grid">
-                <div class="feature">
-                    <div class="feature-icon">🎮</div>
-                    <div class="feature-title">Multiple Modes</div>
-                    <div class="feature-desc">Classic, Blitz, Puzzle & more</div>
+    <footer class="foot">
+        <div class="wrap">
+            <div class="cols">
+                <div>
+                    <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="8,30 56,30 45,45 34,59 25,50 15,41" fill="#8d6b4e"/><polygon points="32,30 56,30 45,45 34,59" fill="#6f533d"/><polygon points="5,28 19,21 45,21 59,28 45,35 19,35" fill="#55c869"/><polygon points="5,28 19,35 45,35 59,28 57,31 45,38 19,38 7,31" fill="#2f9a48"/><ellipse cx="34" cy="28" rx="11" ry="3.4" fill="#7fe08c"/><rect x="33" y="5" width="2.4" height="23" fill="#ffffff"/><polygon points="35.4,5 50,10.5 35.4,16" fill="#ffcc2e"/></svg><span>Gunter Games</span></a>
+                    <address>Gunter Games LLC<br>7901 4th St N #37994<br>St. Petersburg, FL 33702<br><a href="mailto:support@guntergames.io">support@guntergames.io</a></address>
                 </div>
-                <div class="feature">
-                    <div class="feature-icon">⚡</div>
-                    <div class="feature-title">Power-Ups</div>
-                    <div class="feature-desc">Fire, freeze, split & more</div>
+                <div>
+                    <h4>Games</h4>
+                    <ul>
+                        <li><a href="/golf-realms/">Golf Realms</a></li>
+                        <li><a href="/discgolfrealms/">Disc Golf Realms</a></li>
+                        <li><a href="/ballistic/">Ballistic: Brick Breaker</a></li>
+                    </ul>
                 </div>
-                <div class="feature">
-                    <div class="feature-icon">🎨</div>
-                    <div class="feature-title">Customization</div>
-                    <div class="feature-desc">Skins, themes & effects</div>
+                <div>
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="/golfrealms/">Golf Realms help</a></li>
+                        <li><a href="/discgolfrealms/#help">Disc Golf Realms help</a></li>
+                        <li><a href="/ballistic/#help">Ballistic help</a></li>
+                    </ul>
                 </div>
-                <div class="feature">
-                    <div class="feature-icon">🏆</div>
-                    <div class="feature-title">Leaderboards</div>
-                    <div class="feature-desc">Compete globally</div>
+                <div>
+                    <h4>Privacy</h4>
+                    <ul>
+                        <li><a href="/golfrealms/privacy.html">Golf Realms</a></li>
+                        <li><a href="/discgolfrealms/privacy.html">Disc Golf Realms</a></li>
+                        <li><a href="/privacy.html">Ballistic</a></li>
+                    </ul>
                 </div>
             </div>
-        </section>
-
-        <section>
-            <h2>Frequently Asked Questions</h2>
-
-            <div class="faq-item">
-                <p class="faq-question">How do I restore my purchases?</p>
-                <p class="faq-answer">Go to Settings in the app and tap "Restore Purchases". Make sure you're signed in with the same Apple ID you used for the original purchase.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="faq-question">How do I remove ads?</p>
-                <p class="faq-answer">You can purchase the "Remove Ads" option from the Shop. This is a one-time purchase that permanently removes all banner and interstitial ads.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="faq-question">My progress was lost. Can I recover it?</p>
-                <p class="faq-answer">Game progress is stored locally on your device. If you deleted the app or switched devices, progress cannot be recovered. We recommend keeping your device backed up.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="faq-question">How does the prestige system work?</p>
-                <p class="faq-answer">Once you reach a high enough lifetime score, you can prestige to reset your progress in exchange for permanent bonuses. Each prestige level gives you a 5% coin bonus.</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Contact Support</h2>
-            <p>Having issues or have suggestions? We'd love to hear from you!</p>
-            <p style="margin-bottom: 24px;">Please include your device model and iOS version when reporting bugs.</p>
-            <a href="mailto:support@guntergames.io" class="contact-btn">Email Support</a>
-        </section>
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Gunter Games LLC. All rights reserved.</p>
-        <div class="links">
-            <a href="../privacy.html">Privacy Policy</a>
+            <p class="legal">&copy; 2026 Gunter Games LLC. Apple, iPhone and App Store are trademarks of Apple Inc.</p>
         </div>
     </footer>
 </body>

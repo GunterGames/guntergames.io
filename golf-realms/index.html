@@ -5,38 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Golf Realms: Golf &amp; Mini Golf Adventures for iPhone</title>
     <meta name="description" content="Golf Realms is a free 3D golf game for iPhone. Swing with one finger on 20 full-size courses and 7 themed mini golf parks, from floating islands to the Moon. Daily Cup, tournaments and play with friends.">
-    <link rel="canonical" href="https://guntergames.github.io/golf-realms/">
+    <link rel="canonical" href="https://guntergames.io/golf-realms/">
     <meta name="apple-itunes-app" content="app-id=6822476463">
-    <meta name="theme-color" content="#0b1220">
+    <meta name="theme-color" content="#1c56c9">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Gunter Games">
     <meta property="og:title" content="Golf Realms: Golf &amp; Mini Golf Adventures">
     <meta property="og:description" content="Real golf. Unreal places. A free 3D golf game for iPhone with 20 courses, 7 mini golf parks, a Daily Cup and online play with friends.">
-    <meta property="og:url" content="https://guntergames.github.io/golf-realms/">
-    <meta property="og:image" content="https://guntergames.github.io/golf-realms/media/og-1200x630.jpg">
+    <meta property="og:url" content="https://guntergames.io/golf-realms/">
+    <meta property="og:image" content="https://guntergames.io/golf-realms/media/og-1200x630.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Golf Realms: floating island golf greens above the clouds">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Golf Realms: Golf &amp; Mini Golf Adventures">
     <meta name="twitter:description" content="Real golf. Unreal places. A free 3D golf game for iPhone with 20 courses, 7 mini golf parks, a Daily Cup and online play with friends.">
-    <meta name="twitter:image" content="https://guntergames.github.io/golf-realms/media/og-1200x630.jpg">
+    <meta name="twitter:image" content="https://guntergames.io/golf-realms/media/og-1200x630.jpg">
     <meta name="twitter:image:alt" content="Golf Realms: floating island golf greens above the clouds">
 
     <link rel="icon" type="image/png" sizes="64x64" href="media/favicon-64.png">
     <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
     <style>
+        @font-face { font-family: "Nunito"; src: url("/assets/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
-            --bg: #0b1220; --panel: rgba(255, 255, 255, 0.05); --line: rgba(255, 255, 255, 0.10);
-            --text: #ffffff; --soft: #c3cbd9; --dim: #8592a8;
-            --golf: #5fe08a; --golf-deep: #0f2a1a; --gold: #f2c75c;
+            --bg: #f2f6fc; --panel: #ffffff; --line: #dae3f0;
+            --text: #11203a; --soft: #44566f; --dim: #6f8099;
+            --golf: #1f8f43; --golf-deep: #0f2a1a; --gold: #b06f12;
+            color-scheme: light;
         }
         html { scroll-behavior: smooth; }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
         body {
-            font-family: ui-rounded, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: "Nunito", ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden;
         }
         a { color: var(--golf); }
@@ -47,28 +49,28 @@
         .hero { position: relative; }
         .hero-art { position: relative; height: clamp(260px, 42vw, 560px); overflow: hidden; background: #3f74d6; }
         .hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
-        .hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 18, 32, 0) 45%, rgba(11, 18, 32, 0.65) 80%, var(--bg) 100%); }
+        .hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(242, 246, 252, 0) 55%, rgba(242, 246, 252, 0.75) 86%, var(--bg) 100%); }
         .studio { position: absolute; top: 18px; left: 20px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(11, 18, 32, 0.55); color: #ffffff; text-decoration: none; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
         .studio:hover { background: rgba(11, 18, 32, 0.75); }
         .hero-body { position: relative; z-index: 1; margin-top: -84px; display: flex; gap: 26px; align-items: flex-end; }
         .app-icon { width: 132px; height: 132px; border-radius: 30px; flex: 0 0 auto; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5); }
         .hero-text { min-width: 0; padding-bottom: 4px; }
         .kicker { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--golf); }
-        h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.05; margin: 4px 0 6px; }
+        h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 900; line-height: 1.05; margin: 4px 0 6px; }
         .subtitle { color: var(--soft); font-size: 1.15rem; font-weight: 600; }
-        .pitch { margin-top: 26px; font-size: clamp(1.15rem, 2.4vw, 1.4rem); max-width: 46ch; color: #e6ebf3; text-wrap: pretty; }
-        .pitch strong { color: #ffffff; }
+        .pitch { margin-top: 26px; font-size: clamp(1.15rem, 2.4vw, 1.4rem); max-width: 46ch; color: var(--soft); text-wrap: pretty; }
+        .pitch strong { color: var(--text); }
         .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
         .btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 14px; font-weight: 800; text-decoration: none; font-size: 1rem; line-height: 1.2; }
         .btn svg { width: 20px; height: 20px; flex: 0 0 auto; }
-        .btn.store { background: #ffffff; color: #0b1220; padding: 10px 20px 10px 16px; }
+        .btn.store { background: var(--text); color: #ffffff; padding: 10px 20px 10px 16px; }
         .btn.store svg { width: 26px; height: 26px; }
         .btn.store span { display: flex; flex-direction: column; }
         .btn.store small { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em; }
         .btn.store b { font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; }
-        .btn.store:hover { background: #e8eef7; }
-        .btn.quiet { background: rgba(255, 255, 255, 0.08); color: var(--text); border: 1px solid var(--line); }
-        .btn.quiet:hover { background: rgba(255, 255, 255, 0.14); }
+        .btn.store:hover { background: #1d3157; }
+        .btn.quiet { background: #ffffff; color: var(--text); border: 2px solid var(--line); }
+        .btn.quiet:hover { background: #e6f6ea; border-color: var(--golf); }
         .note { margin-top: 12px; color: var(--dim); font-size: 0.9rem; }
 
         /* Sections */
@@ -78,23 +80,23 @@
 
         /* Trailer + intro */
         .intro { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 48px; align-items: center; }
-        .trailer { width: 100%; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; background: #000; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+        .trailer { width: 100%; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; background: #000; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(17, 32, 58, 0.3); }
         .trailer video { width: 100%; height: 100%; object-fit: cover; }
         .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 26px; list-style: none; }
         .facts li { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; color: var(--soft); font-size: 0.92rem; line-height: 1.35; }
-        .facts b { display: block; color: #ffffff; font-size: 1.5rem; font-weight: 800; line-height: 1.15; }
+        .facts b { display: block; color: var(--golf); font-size: 1.5rem; font-weight: 800; line-height: 1.15; }
 
         /* Gallery */
         .gallery { display: flex; gap: 14px; overflow-x: auto; padding: 6px 20px 18px; margin: 22px -20px 0; scroll-snap-type: x mandatory; scroll-padding: 0 20px; -webkit-overflow-scrolling: touch; }
         .gallery figure { flex: 0 0 auto; width: 230px; scroll-snap-align: start; }
-        .gallery img { width: 100%; height: auto; aspect-ratio: 600 / 1304; border-radius: 20px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); background: #18233a; }
+        .gallery img { width: 100%; height: auto; aspect-ratio: 600 / 1304; border-radius: 20px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); background: #dfe9f7; }
         .gallery::-webkit-scrollbar { height: 8px; }
-        .gallery::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); border-radius: 8px; }
+        .gallery::-webkit-scrollbar-thumb { background: #c5d2e6; border-radius: 8px; }
         .hint { color: var(--dim); font-size: 0.88rem; margin-top: 4px; }
 
         /* Features */
         .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
-        .card { background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 24px 24px 26px; }
+        .card { background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 24px 24px 26px; box-shadow: 0 1px 2px rgba(17, 32, 58, 0.06), 0 10px 30px rgba(17, 32, 58, 0.08); }
         .card h3 { font-size: 1.18rem; line-height: 1.25; margin-bottom: 8px; }
         .card .num { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; display: block; }
         .card p, .card li { color: var(--soft); font-size: 0.97rem; }
@@ -105,7 +107,11 @@
         .spot { border-radius: 26px; border: 1px solid var(--line); padding: 36px; display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 40px; align-items: center; }
         .spot.friends { background: linear-gradient(150deg, #13402a 0%, var(--golf-deep) 75%); }
         .spot.compete { background: linear-gradient(150deg, #2a2d62 0%, #1c1f3e 75%); }
-        .spot p { color: var(--soft); margin-top: 10px; }
+        .spot { color: #ffffff; }
+        .spot p { color: #d5e2da; margin-top: 10px; }
+        .spot .card { border-color: rgba(255, 255, 255, 0.14); box-shadow: none; }
+        .spot .card p, .spot .card li { color: #d5e2da; }
+        .spot .btn.quiet { background: rgba(255, 255, 255, 0.12); color: #ffffff; border-color: rgba(255, 255, 255, 0.4); }
         .spot img { width: 100%; max-width: 240px; margin: 0 auto; border-radius: 20px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); }
         .pills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin-top: 18px; }
         .pills li { font-size: 0.85rem; font-weight: 700; background: rgba(255, 255, 255, 0.09); padding: 5px 12px; border-radius: 999px; }
